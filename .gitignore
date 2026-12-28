@@ -1,0 +1,7 @@
+out/
+node_modules/
+.vscode-test/
+*.vsix
+
+# --- 本地开发临时目录 (不跟踪) ---
+tmp/
